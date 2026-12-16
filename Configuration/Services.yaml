@@ -1,0 +1,12 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  SvenJuergens\Minifill\Service\:
+    resource: '../Classes/Service/*'
+
+  # The driver is not created by the container and gets the service through makeInstance()
+  SvenJuergens\Minifill\Service\RemoteFileFetcher:
+    public: true

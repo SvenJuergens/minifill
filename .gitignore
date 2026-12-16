@@ -1,0 +1,5 @@
+/vendor/
+/public/
+/composer.lock
+/.idea/
+.DS_Store

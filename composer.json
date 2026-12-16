@@ -1,0 +1,31 @@
+{
+    "name": "svenjuergens/minifill",
+    "description": "Fetches missing files of local storages from one remote domain, configured in the extension configuration",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "keywords": ["TYPO3", "extension", "FAL", "missing files", "development"],
+    "authors": [
+        {
+            "name": "Sven Juergens",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/SvenJuergens/minifill/issues",
+        "source": "https://github.com/SvenJuergens/minifill"
+    },
+    "require": {
+        "php": ">=8.2",
+        "typo3/cms-core": "^13.4 || ^14.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "SvenJuergens\\Minifill\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "minifill"
+        }
+    }
+}

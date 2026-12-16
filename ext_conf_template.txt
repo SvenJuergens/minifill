@@ -1,0 +1,5 @@
+# cat=basic//10; type=boolean; label=Enable: Fetch missing files of local storages from the domain below
+enabled = 0
+
+# cat=basic//20; type=string; label=Domain: Address of the system that has the files, for example https://www.example.org
+domain =
